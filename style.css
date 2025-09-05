@@ -1,0 +1,80 @@
+body{
+    margin: 0;
+    padding: 80px;
+}
+nav{
+    background-color: beige;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100vw;
+    display: flex;
+    margin: 0px;
+    padding: 10px;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+}
+a{
+    border: solid black;
+    height: 20%;
+    width: 10%;
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight:bold ;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#wrapper{
+     position: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+p{
+    font-weight: bolder;
+    font-size: larger;
+}
+p{
+    font-weight: bolder;
+    font-size: larger;
+}
+h1{
+    background-color: black;
+    width: 90vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form{
+    font-weight: bolder;
+    font-size: 10vh;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#submit{border: solid black;
+    border-radius: 50%;
+    background-color: black;
+    color: white;
+        margin: 10px;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight:bold ;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#guessField{
+margin: 10px;
+padding: 10px;
+}
